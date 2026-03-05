@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.signup-card {
+    width: 400px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+    border: 1px solid #ccc;
+}
+
+.card-header {
+    background: linear-gradient(to bottom, #cedee9, #97bbd4);
+    padding: 10px;
+    color: #4a6a8a;
+    font-weight: bold;
+    text-align: center;
+    position: relative;
+    border-bottom: 1px solid #8ba8c0;
+}
+
+.card-body {
+    padding: 20px;
+    padding-top: 80px;
+    position: relative; 
+}
+
+.logo {
+    position: absolute; 
+    top: 30px;
+    right: 15px;
+    width: 60px;
+    height: 60px;
+}
+.login-prompt {
+    font-size: 0.9em;
+    margin-bottom: 20px;
+    padding-right: 70px;
+}
+
+.input-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.input-group label {
+    font-size: 0.85em;
+    font-weight: bold;
+    color: #555;
+    width: 40%;
+    text-align: right;
+    margin-right: 15px;
+}
+
+.input-group input {
+    width: 60%;
+    padding: 5px;
+    border: 1px solid #adc2d5;
+    border-radius: 4px;
+}
+
+.terms {
+    margin-top: 15px;
+    font-size: 0.8em;
+    color: #444;
+}
+
+.card-footer {
+    background: linear-gradient(to bottom, #f2f2f2, #dcdcdc);
+    padding: 15px;
+    text-align: center;
+    border-top: 1px solid #ccc;
+}
+
+.signup-btn {
+    background: linear-gradient(to bottom, #ffffff, #e6e6e6);
+    border: 1px solid #aaa;
+    padding: 5px 25px;
+    border-radius: 5px;
+    color: #4a6a8a;
+    font-weight: bold;
+    cursor: pointer;
+}
